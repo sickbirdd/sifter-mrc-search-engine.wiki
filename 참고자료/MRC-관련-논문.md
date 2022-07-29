@@ -6,3 +6,4 @@
 
 [TabQA___Question_Answering_Model_for_Table_Data.pdf](uploads/ffcca48c4d79fd9e0711b9a8abf1ba62/TabQA___Question_Answering_Model_for_Table_Data.pdf)
 
+[캡스톤_논문_발표_데이터셋_김태현_박제현_.pptx](uploads/f68a4a788c455de67a5d87172c46a4f1/캡스톤_논문_발표_데이터셋_김태현_박제현_.pptx)
