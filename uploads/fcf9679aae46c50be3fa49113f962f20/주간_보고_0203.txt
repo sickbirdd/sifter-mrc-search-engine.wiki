@@ -1,0 +1,32 @@
+2023.02.02											2023.02.03
+* post-training 전처리 뼈대코드 및 readData 함수 정의							* post-training 전처리 test code 작성
+1. 전처리 시 공통적으로 사용되는 변수 정의								1. readData test code 작성
+	- modelName 	: (추후 필요 없을 시 삭제 예정)							세팅 파일 설정 ( 모델 이름, 파일 경로, Dom 구조 내 요소)
+	- tokenizer 	: 토크나이저									이후 객체 불러오는 과정에서 변수 설정 후
+	- data	  	: json 파일 읽어와 저장하는 list (private)						초기 size, data 리스트 0개, 빈 배열인지 확인
+	- size		: data size (private)									이후 readData 하고 그 개수 및 첫 번째 data 출력
+
+2. private로 선언한 변수 불러오는 함수 작성
+
+3. 전처리에 사용될 함수 뼈대 작성
+	- readData
+	- removeSpecialCharacters
+	- nextSentencePrediction
+	- maskedLanguageModel
+
+4. readData 함수 정의 
+	- 일반화 위해 함수 정의
+		* __contextFinder(self, contextDictAndList, dataDOM) -> (private)
+		: Dictionary와 List로 구성된 파일 내에서 특정 DOM 구조내의 요소들을 
+		  리스트에 담아 반환한다. (#: List, any: Dictionary)
+	- 이후 readData에서 dataFormat에 맞는 file 모두 불러와 __contextFinder 함수 실행
+	- contextFinder 함수 결과 값 __data에 append
+
+5. 개선점
+	- contextFinder 함수에서 data가 그냥 원문일 시 처리
+	- readData에서 받아야할 dataFormat이 여러개인 경우 처리
+	- modelName 변수에서 삭제?
+	-> 추후 필요할 경우 개선
+
+
+
